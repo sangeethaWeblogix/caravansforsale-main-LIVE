@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2657,
+    "count": 2656,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -2513,7 +2513,6 @@
         "van-cruiser/outlaw-hto/",
         "van-cruiser/wild-mountain-cat-hto/",
         "van-cruiser/xdiesel-machine/",
-        "vanguard/14ft-hybrid/",
         "vanguard/summer-bay/",
         "vanguard/xt-classic-premier/",
         "vecto/18f-cd-caf-leisure/",
@@ -2661,5 +2660,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-11-27 09:51:09"
+    "generated_at": "2026-11-29 09:49:46"
 }

@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "region-make",
-    "count": 1013,
+    "count": 1012,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/avida/",
         "australian-capital-territory-state/australian-capital-territory-region/crusader/",
@@ -863,7 +863,6 @@
         "victoria-state/north-west-region/new-age/",
         "victoria-state/north-west-region/option-rv/",
         "victoria-state/north-west-region/snowy-river/",
-        "victoria-state/north-west-region/vanguard/",
         "victoria-state/shepparton-region/argonaut/",
         "victoria-state/shepparton-region/aussie-wide/",
         "victoria-state/shepparton-region/avan/",
@@ -1017,5 +1016,5 @@
         "western-australia-state/western-australia-outback-south-region/western/",
         "western-australia-state/western-australia-outback-south-region/windsor/"
     ],
-    "generated_at": "2026-11-27 09:51:09"
+    "generated_at": "2026-11-29 09:49:46"
 }

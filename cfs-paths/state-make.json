@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "state-make",
-    "count": 610,
+    "count": 609,
     "paths": [
         "australian-capital-territory-state/avida/",
         "australian-capital-territory-state/crusader/",
@@ -506,7 +506,6 @@
         "victoria-state/urecau/",
         "victoria-state/vacationer/",
         "victoria-state/van-cruiser/",
-        "victoria-state/vanguard/",
         "victoria-state/vecto/",
         "victoria-state/victory/",
         "victoria-state/villa/",
@@ -614,5 +613,5 @@
         "western-australia-state/xtour/",
         "western-australia-state/zone-rv/"
     ],
-    "generated_at": "2026-11-27 09:51:09"
+    "generated_at": "2026-11-29 09:49:46"
 }
