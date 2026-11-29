@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "region-make",
-    "count": 1012,
+    "count": 1011,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/avida/",
         "australian-capital-territory-state/australian-capital-territory-region/crusader/",
@@ -239,7 +239,6 @@
         "queensland-state/brisbane-region/boss-adventure/",
         "queensland-state/brisbane-region/bruder/",
         "queensland-state/brisbane-region/concept/",
-        "queensland-state/brisbane-region/cub/",
         "queensland-state/brisbane-region/design-rv/",
         "queensland-state/brisbane-region/ezytrail/",
         "queensland-state/brisbane-region/fantasy/",
@@ -1016,5 +1015,5 @@
         "western-australia-state/western-australia-outback-south-region/western/",
         "western-australia-state/western-australia-outback-south-region/windsor/"
     ],
-    "generated_at": "2026-11-29 09:49:46"
+    "generated_at": "2026-11-30 06:47:13"
 }
