@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2656,
+    "count": 2655,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -1466,7 +1466,6 @@
         "maverick/storm-9/",
         "maverick/viper-13/",
         "maverick/viper-16dl/",
-        "mdc/12/",
         "mdc/ausrv-xl13e-mkiii/",
         "mdc/ausrv-xl15-4e-mkiii/",
         "mdc/ausrv-xl15e-mkiii/",
@@ -2660,5 +2659,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-01 10:16:41"
+    "generated_at": "2026-12-02 00:59:05"
 }
