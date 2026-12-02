@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "region-make",
-    "count": 1011,
+    "count": 1010,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/avida/",
         "australian-capital-territory-state/australian-capital-territory-region/crusader/",
@@ -478,7 +478,6 @@
         "south-australia-state/adelaide-region/adria/",
         "south-australia-state/adelaide-region/avan/",
         "south-australia-state/adelaide-region/blue-tongue/",
-        "south-australia-state/adelaide-region/conqueror/",
         "south-australia-state/adelaide-region/coromal/",
         "south-australia-state/adelaide-region/coronet-rv/",
         "south-australia-state/adelaide-region/crusader/",
@@ -1015,5 +1014,5 @@
         "western-australia-state/western-australia-outback-south-region/western/",
         "western-australia-state/western-australia-outback-south-region/windsor/"
     ],
-    "generated_at": "2026-12-02 00:59:06"
+    "generated_at": "2026-12-03 10:13:36"
 }

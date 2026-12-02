@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "makes",
-    "count": 250,
+    "count": 249,
     "paths": [
         "adria/",
         "adventura/",
@@ -46,7 +46,6 @@
         "compass/",
         "concept/",
         "condor/",
-        "conqueror/",
         "coromal/",
         "coronet-rv/",
         "cosy-cab/",
@@ -254,5 +253,5 @@
         "york/",
         "zone-rv/"
     ],
-    "generated_at": "2026-12-02 00:59:05"
+    "generated_at": "2026-12-03 10:13:35"
 }

@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2655,
+    "count": 2654,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -301,7 +301,6 @@
         "concept/rs206/",
         "concept/xtc-semi-off-road/",
         "condor/ultimate-family/",
-        "conqueror/uev-490/",
         "coromal/adventure-seeker/",
         "coromal/appeal-554/",
         "coromal/appeal-647s/",
@@ -2659,5 +2658,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-02 00:59:05"
+    "generated_at": "2026-12-03 10:13:36"
 }

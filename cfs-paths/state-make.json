@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "state-make",
-    "count": 609,
+    "count": 608,
     "paths": [
         "australian-capital-territory-state/avida/",
         "australian-capital-territory-state/crusader/",
@@ -255,7 +255,6 @@
         "south-australia-state/avan/",
         "south-australia-state/blue-sky/",
         "south-australia-state/blue-tongue/",
-        "south-australia-state/conqueror/",
         "south-australia-state/coromal/",
         "south-australia-state/coronet-rv/",
         "south-australia-state/creative/",
@@ -613,5 +612,5 @@
         "western-australia-state/xtour/",
         "western-australia-state/zone-rv/"
     ],
-    "generated_at": "2026-12-02 00:59:05"
+    "generated_at": "2026-12-03 10:13:36"
 }
