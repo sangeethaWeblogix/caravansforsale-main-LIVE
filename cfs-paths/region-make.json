@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "region-make",
-    "count": 1010,
+    "count": 1009,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/avida/",
         "australian-capital-territory-state/australian-capital-territory-region/crusader/",
@@ -83,7 +83,6 @@
         "new-south-wales-state/illawarra-region/titan/",
         "new-south-wales-state/illawarra-region/titanium/",
         "new-south-wales-state/mid-north-coast-region/avan/",
-        "new-south-wales-state/mid-north-coast-region/bruder/",
         "new-south-wales-state/mid-north-coast-region/essential/",
         "new-south-wales-state/mid-north-coast-region/jayco/",
         "new-south-wales-state/mid-north-coast-region/jb/",
@@ -1014,5 +1013,5 @@
         "western-australia-state/western-australia-outback-south-region/western/",
         "western-australia-state/western-australia-outback-south-region/windsor/"
     ],
-    "generated_at": "2026-12-04 10:16:34"
+    "generated_at": "2026-12-06 08:35:17"
 }

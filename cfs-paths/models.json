@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2654,
+    "count": 2653,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -212,7 +212,6 @@
         "bruder/exp-10/",
         "bruder/exp-7/",
         "bruder/exp-8/",
-        "bruder/exp6/",
         "bushmaster/bluegum/",
         "bushmaster/explorer/",
         "bushmaster/ironbark/",
@@ -2658,5 +2657,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-04 10:16:34"
+    "generated_at": "2026-12-06 08:35:17"
 }

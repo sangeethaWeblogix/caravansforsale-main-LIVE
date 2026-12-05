@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "state-make",
-    "count": 608,
+    "count": 607,
     "paths": [
         "australian-capital-territory-state/avida/",
         "australian-capital-territory-state/crusader/",
@@ -19,7 +19,6 @@
         "new-south-wales-state/billabong/",
         "new-south-wales-state/blue-tongue/",
         "new-south-wales-state/bluewater/",
-        "new-south-wales-state/bruder/",
         "new-south-wales-state/cadillac-rv/",
         "new-south-wales-state/coach-rv/",
         "new-south-wales-state/concept/",
@@ -612,5 +611,5 @@
         "western-australia-state/xtour/",
         "western-australia-state/zone-rv/"
     ],
-    "generated_at": "2026-12-04 10:16:34"
+    "generated_at": "2026-12-06 08:35:17"
 }
