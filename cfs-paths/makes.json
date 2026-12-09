@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "makes",
-    "count": 249,
+    "count": 248,
     "paths": [
         "adria/",
         "adventura/",
@@ -246,12 +246,11 @@
         "windsor/",
         "winnebago/",
         "wonder-roo/",
-        "wonderland/",
         "x-series-rv/",
         "xplore-rv/",
         "xtour/",
         "york/",
         "zone-rv/"
     ],
-    "generated_at": "2026-12-08 10:29:19"
+    "generated_at": "2026-12-10 03:07:48"
 }

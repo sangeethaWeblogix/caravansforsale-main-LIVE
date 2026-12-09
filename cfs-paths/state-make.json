@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "state-make",
-    "count": 607,
+    "count": 606,
     "paths": [
         "australian-capital-territory-state/avida/",
         "australian-capital-territory-state/crusader/",
@@ -510,7 +510,6 @@
         "victoria-state/viscount/",
         "victoria-state/wildtrail/",
         "victoria-state/windsor/",
-        "victoria-state/wonderland/",
         "victoria-state/x-series-rv/",
         "victoria-state/xplore-rv/",
         "victoria-state/xtour/",
@@ -611,5 +610,5 @@
         "western-australia-state/xtour/",
         "western-australia-state/zone-rv/"
     ],
-    "generated_at": "2026-12-08 10:29:20"
+    "generated_at": "2026-12-10 03:07:48"
 }

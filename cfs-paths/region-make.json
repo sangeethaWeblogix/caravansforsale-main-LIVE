@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "region-make",
-    "count": 1009,
+    "count": 1007,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/avida/",
         "australian-capital-territory-state/australian-capital-territory-region/crusader/",
@@ -699,7 +699,6 @@
         "victoria-state/hume-region/royal-flair/",
         "victoria-state/hume-region/seascape/",
         "victoria-state/hume-region/suncoast/",
-        "victoria-state/hume-region/traveller/",
         "victoria-state/hume-region/union-rv/",
         "victoria-state/hume-region/van-cruiser/",
         "victoria-state/hume-region/x-series-rv/",
@@ -829,7 +828,6 @@
         "victoria-state/melbourne-region/viscount/",
         "victoria-state/melbourne-region/wildtrail/",
         "victoria-state/melbourne-region/windsor/",
-        "victoria-state/melbourne-region/wonderland/",
         "victoria-state/melbourne-region/x-series-rv/",
         "victoria-state/melbourne-region/xplore-rv/",
         "victoria-state/melbourne-region/xtour/",
@@ -1013,5 +1011,5 @@
         "western-australia-state/western-australia-outback-south-region/western/",
         "western-australia-state/western-australia-outback-south-region/windsor/"
     ],
-    "generated_at": "2026-12-08 10:29:20"
+    "generated_at": "2026-12-10 03:07:48"
 }

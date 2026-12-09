@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2653,
+    "count": 2651,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -144,7 +144,6 @@
         "avan/owen/",
         "avan/pop-top/",
         "avan/tayla/",
-        "avan/tayla-mkii/",
         "avan/the-erin-mk11/",
         "avan/the-marion/",
         "avida/sapphire/",
@@ -2615,7 +2614,6 @@
         "winnebago/mossman/",
         "wonder-roo/premium-off-road-off-grid-caravan/",
         "wonder-roo/xtr/",
-        "wonderland/amaroo-hornet/",
         "x-series-rv/commander/",
         "x-series-rv/evader/",
         "x-series-rv/family-van-commander/",
@@ -2657,5 +2655,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-08 10:29:20"
+    "generated_at": "2026-12-10 03:07:48"
 }
