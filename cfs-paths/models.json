@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2651,
+    "count": 2649,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -348,7 +348,6 @@
         "cosy-cab/pembrey/",
         "creative/grant-tourer/",
         "creative/tanami/",
-        "crusader/136-rd-terrain-tuff/",
         "crusader/15-series-super-x/",
         "crusader/aramis/",
         "crusader/centaur-x/",
@@ -1776,7 +1775,6 @@
         "paramount/signature-series/",
         "paramount/tribute/",
         "paramount/tuff-mudda/",
-        "paramount/utility/",
         "paramount/vogue/",
         "pathfinder/rugged-trek/",
         "pathfinder/trek-life/",
@@ -2655,5 +2653,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-10 03:07:48"
+    "generated_at": "2026-12-11 03:03:18"
 }

@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "cat-region",
-    "count": 261,
+    "count": 259,
     "paths": [
         "family-category/australian-capital-territory-state/australian-capital-territory-region/",
         "family-category/new-south-wales-state/central-coast-region/",
@@ -128,7 +128,6 @@
         "luxury-category/victoria-state/mornington-peninsula-region/",
         "luxury-category/victoria-state/north-west-region/",
         "luxury-category/victoria-state/shepparton-region/",
-        "luxury-category/victoria-state/warrnambool-and-south-west-region/",
         "luxury-category/western-australia-state/mandurah-region/",
         "luxury-category/western-australia-state/perth-region/",
         "luxury-category/western-australia-state/western-australia-outback-south-region/",
@@ -260,10 +259,9 @@
         "touring-category/victoria-state/mornington-peninsula-region/",
         "touring-category/victoria-state/north-west-region/",
         "touring-category/victoria-state/shepparton-region/",
-        "touring-category/victoria-state/warrnambool-and-south-west-region/",
         "touring-category/western-australia-state/mandurah-region/",
         "touring-category/western-australia-state/perth-region/",
         "touring-category/western-australia-state/western-australia-outback-south-region/"
     ],
-    "generated_at": "2026-12-10 03:07:49"
+    "generated_at": "2026-12-11 03:03:19"
 }

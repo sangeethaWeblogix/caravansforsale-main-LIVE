@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "regions",
-    "count": 46,
+    "count": 45,
     "paths": [
         "australian-capital-territory-state/australian-capital-territory-region/",
         "new-south-wales-state/central-coast-region/",
@@ -45,10 +45,9 @@
         "victoria-state/mornington-peninsula-region/",
         "victoria-state/north-west-region/",
         "victoria-state/shepparton-region/",
-        "victoria-state/warrnambool-and-south-west-region/",
         "western-australia-state/mandurah-region/",
         "western-australia-state/perth-region/",
         "western-australia-state/western-australia-outback-south-region/"
     ],
-    "generated_at": "2026-12-10 03:07:48"
+    "generated_at": "2026-12-11 03:03:18"
 }
