@@ -1,7 +1,7 @@
 {
     "success": true,
     "type": "models",
-    "count": 2649,
+    "count": 2648,
     "paths": [
         "adria/action-361-lt/",
         "adria/action-361lt/",
@@ -1205,7 +1205,6 @@
         "jayco/silverline-outback/",
         "jayco/silverline-outback-21-65-4-ob/",
         "jayco/silverline-outback-24-75-4/",
-        "jayco/silverline-slide-out/",
         "jayco/starcraft/",
         "jayco/starcraft-13-42-4/",
         "jayco/starcraft-16-67-5/",
@@ -2653,5 +2652,5 @@
         "zone-rv/summit/",
         "zone-rv/venture/"
     ],
-    "generated_at": "2026-12-12 10:42:22"
+    "generated_at": "2026-12-13 04:51:28"
 }
